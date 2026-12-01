@@ -1,148 +1,200 @@
-# AI免费网站资源大汇总
-OpenAI 开发的 ChatGPT 自上线以来迅速在全球范围内引起轰动。仅仅五天时间，用户数就突破了百万大关，而在不到三个月的时间里，月活跃用户数更是惊人地超过了一亿，创造了软件产品用户增长速度的历史新纪录。这一成就激发了我对 ChatGPT 的极大兴趣。在我初次尝试使用它时，它出色的表现让我震惊。ChatGPT 不仅能真正理解我的话，还能将对话的上下文关联起来，这在以往是难以想象的。现在，这一切已经成为现实，标志着人类在人工智能领域迈出了重要的一步。
+# AI 工具导航｜ChatGPT、Claude、DeepSeek 等主流 AI 与场景推荐
 
-最近，我在网络上发现了许多关于 ChatGPT 的有趣玩法和实用应用。这促使我思考是否应该将我在这段时间内发现的资料与大家分享。于是，我利用周末的时间进行了整理和分类，收集了一系列关于人工智能领域的网站和教程，并决定将这些资源开源。我希望这个项目能够为大家提供帮助，并诚邀大家通过提交 [issue](https://github.com/liyanan666/ai-website-list/issues) 来补充或指正信息。我将会审核并更新信息，确保项目的准确性和实用性。开源项目的成功离不开社区的共同努力，我期待着大家的积极参与，一起携手打造一个更加完善的开源资源库。
+**AI Website List · 精选 AI 网站、AI 助手与生产力工具**
+
+从主流 AI 助手开始，按 AI 搜索、写作、读论文、绘画、视频、办公、编程和翻译等场景，找到适合自己的工具。每个条目都提供官网入口和用途说明，方便收藏、比较与长期查阅。
+
+最近整理：**2026-12-01**。本清单根据产品官方公开信息整理，场景建议供选型参考，不是性能排名；免费额度、订阅权益、模型和地区支持以各官网为准。
 
 ## 目录
 
-* [AI 聊天相关](#ai-聊天相关)
+- [主流 AI 助手与大模型入口](#主流-ai-助手与大模型入口)
+- [按场景快速选工具](#按场景快速选工具)
+- [AI 搜索与资料调研](#ai-搜索与资料调研)
+- [AI 写作与内容创作](#ai-写作与内容创作)
+- [AI 读论文与文档分析](#ai-读论文与文档分析)
+- [AI 绘画与图片设计](#ai-绘画与图片设计)
+- [AI 视频生成](#ai-视频生成)
+- [AI 办公与 PPT 表格](#ai-办公与-ppt-表格)
+- [AI 编程与网站开发](#ai-编程与网站开发)
+- [AI 音乐与语音生成](#ai-音乐与语音生成)
+- [AI 翻译与英文润色](#ai-翻译与英文润色)
+- [常见问题](#常见问题)
+- [推荐工具与参与维护](#推荐工具与参与维护)
 
-* [AI 绘画相关](#ai-绘画相关)
+## 主流 AI 助手与大模型入口
 
-* [AI 办公相关](#ai-办公相关)
+刚接触 AI，可以先从下面的通用助手中选一个，尝试问答、写作和资料整理，再根据任务选择专门工具。
 
-* [AI 其他场景](#ai-其他场景)
+| AI 产品                                            | 开发方     | 可以从这些任务开始                     |
+| -------------------------------------------------- | ---------- | -------------------------------------- |
+| [ChatGPT（GPT）](https://chatgpt.com/)             | OpenAI     | 日常问答、写作、代码辅助、图片创作     |
+| [Claude](https://claude.ai/)                       | Anthropic  | 长文整理、内容起草、代码分析与协作     |
+| [Gemini](https://gemini.google.com/)               | Google     | 通用问答、多模态任务与 Google 生态协作 |
+| [DeepSeek（深度求索）](https://chat.deepseek.com/) | 深度求索   | 中文问答、推理、数学与代码问题         |
+| [豆包](https://www.doubao.com/)                    | 字节跳动   | 中文对话、日常写作与创意表达           |
+| [Kimi](https://www.kimi.com/)                      | 月之暗面   | 资料搜索、文件阅读与内容整理           |
+| [千问（通义千问）](https://www.qianwen.com/)       | 阿里巴巴   | 中文问答、学习辅助与办公任务           |
+| [Perplexity](https://www.perplexity.ai/)           | Perplexity | 联网搜索、带来源的回答与资料调研       |
 
-## AI 聊天相关
+**怎么选？** 日常使用先比较回答是否符合需求；处理资料时看文件支持和来源引用；写代码时看能否结合项目上下文。用同一个真实任务试用，比只比较模型名称更有参考价值。
 
-* [ChatGPT 官网（需要翻墙）](https://chat.openai.com/chat)
+GPT 是 OpenAI 的模型系列，ChatGPT 是面向用户的产品。上表列出的是产品使用入口。
 
-* ChatGPT 镜像站点
+## 按场景快速选工具
 
-   * [ai写作](https://www.atalk-ai.com/talk/)
+| 你想做什么                         | 建议先看                                    |
+| ---------------------------------- | ------------------------------------------- |
+| 查资料、做选题或竞品调研           | [AI 搜索与资料调研](#ai-搜索与资料调研)     |
+| 写周报、公众号、小红书或营销文案   | [AI 写作与内容创作](#ai-写作与内容创作)     |
+| 读 PDF、找文献、整理研究笔记       | [AI 读论文与文档分析](#ai-读论文与文档分析) |
+| 做海报、插画、产品配图             | [AI 绘画与图片设计](#ai-绘画与图片设计)     |
+| 把文字或图片变成视频片段           | [AI 视频生成](#ai-视频生成)                 |
+| 做演示文稿、处理 Excel、整理知识库 | [AI 办公与 PPT 表格](#ai-办公与-ppt-表格)   |
+| 写代码、改项目、搭建网页原型       | [AI 编程与网站开发](#ai-编程与网站开发)     |
+| 创作歌曲、生成旁白或配音           | [AI 音乐与语音生成](#ai-音乐与语音生成)     |
+| 翻译文档、修改英文表达             | [AI 翻译与英文润色](#ai-翻译与英文润色)     |
 
-   * [Free GPT（需要翻墙）](https://freegpt.one/)
+## AI 搜索与资料调研
 
-   * [BAI Chat（需要翻墙）](https://chatbot.theb.ai/)
- 
-   * [ai写论文](https://www.atalk-ai.com/talk/article)
+适合选题研究、信息检索、产品对比和收集参考资料。
 
-   * [GPT3.5-Chatbot](https://thechatgpt.ai/chat)
+| 工具                                     | 适合做什么             | 选择理由                             |
+| ---------------------------------------- | ---------------------- | ------------------------------------ |
+| [Perplexity](https://www.perplexity.ai/) | 搜索问题并梳理资料     | 回答附带来源，方便继续阅读和核对     |
+| [Kimi](https://www.kimi.com/)            | 中文资料搜索与内容整理 | 可围绕搜索结果继续追问，逐步收敛问题 |
 
-   * [Copy AI](https://app.copy.ai/projects/22714728?tab=results&tool=chat)
+使用建议：提问时写清时间范围、地区和输出格式；引用结论前打开原始来源，确认发布日期与上下文。
 
-   * [自由聊天 - 达芬奇](https://ai.teefactech.com/custom)
+## AI 写作与内容创作
 
-   * [QAChat](https://qachat.cc/)
+适合文章大纲、工作周报、营销文案、社交媒体内容和文本改写。
 
-   * [公益 GPT](https://gpt.huijia.cf/)
+| 工具                                 | 适合做什么                         | 选择理由                             |
+| ------------------------------------ | ---------------------------------- | ------------------------------------ |
+| [海鲸 AI](https://www.haijingai.com) | 公文、周报、营销文案与社交媒体内容 | 提供场景写作模板，方便起草和修改内容 |
+| [Claude](https://claude.ai/)         | 长文起草、结构调整与表达润色       | 适合通过多轮对话逐步修改稿件         |
+| [ChatGPT](https://chatgpt.com/)      | 头脑风暴、标题、脚本和内容改写     | 可围绕同一主题迭代不同内容形式       |
 
-   * [AI Chat](https://ai227.com/)
+使用建议：提供读者、发布平台、字数、语气和参考素材，让 AI 先给大纲，再逐段完善正文。
 
-   * [94 GPT（需要翻墙）](https://94gpt.com/)
-     
-   * [ai文档解析](https://www.atalk-ai.com/talk/docs)
+## AI 读论文与文档分析
 
-   * [ChatAI（需要翻墙）](https://chat.uue.me/)
+适合阅读 PDF、检索文献、提取研究信息和整理文献综述素材。
 
-   * [ChatGPT Vercel](https://www.yubadev.com/)
+| 工具                                | 适合做什么                   | 选择理由                                 |
+| ----------------------------------- | ---------------------------- | ---------------------------------------- |
+| [Elicit](https://elicit.com/)       | 文献检索、论文筛选与信息提取 | 面向科研资料整理和证据梳理               |
+| [Consensus](https://consensus.app/) | 围绕研究问题查找论文与结论   | 从学术文献出发组织回答，方便追溯研究来源 |
 
-   * [ChatGPT Bot（需要翻墙）](https://gpt.xeasy.me/)
+使用建议：要求给出原文位置、论文标题或 DOI，并回到原论文核对结论、研究对象和引用信息。
 
-   * [ChatGPT - 仅用于开发交流](https://chat.yqcloud.top/)
+## AI 绘画与图片设计
 
-   * [AI免费中文公益版（需要翻墙）](https://gpt.tool00.com/)
+适合插画、海报、社交媒体配图、电商素材和视觉创意探索。
 
-   * [Poe - Sage（需要翻墙）](https://poe.com/)
+| 工具                                      | 适合做什么                 | 选择理由                                 |
+| ----------------------------------------- | -------------------------- | ---------------------------------------- |
+| [Midjourney](https://www.midjourney.com/) | 风格探索、概念图与创意视觉 | 适合围绕构图、材质、光线反复调整提示词   |
+| [即梦 AI](https://jimeng.jianying.com/)   | 中文提示词生图与图片创意   | 图片与视频创作入口集中，方便衔接素材制作 |
+| [Canva（可画）](https://www.canva.com/)   | 海报、封面与品牌素材排版   | 将图片素材与模板、文字和版式结合         |
 
-* [文心一言](https://yiyan.baidu.com/)
+使用建议：说明主体、用途、画面比例、风格和需要保留的元素；有文字排版需求时，结合设计工具完成成稿。
 
-* [微信 -WeLM](https://welm.weixin.qq.com/docs/playground/)
+## AI 视频生成
 
-## AI 绘画相关
+适合短视频素材、分镜探索、产品展示和让静态图片产生动态效果。
 
-* AI 绘图
+| 工具                                    | 适合做什么                       | 选择理由                       |
+| --------------------------------------- | -------------------------------- | ------------------------------ |
+| [即梦 AI](https://jimeng.jianying.com/) | 文生视频、图生视频与中文创意短片 | 可从文字或图片开始制作视频片段 |
+| [Runway](https://runway.com/)           | 视频生成、视觉效果与创意制作     | 面向影像素材生成和后续创作流程 |
 
-    * [AI绘画](https://www.atalk-ai.com/talk/image)
+使用建议：先确定主体动作、镜头运动、场景和时长，再生成短片段，最后用剪辑工具组合成完整视频。
 
-    * [Stable Diffusion 2-1（需要翻墙）](https://huggingface.co/spaces/stabilityai/stable-diffusion)
+## AI 办公与 PPT 表格
 
-    * [SIX PEN Art](https://6pen.art/generate)
+适合汇报演示、表格处理、团队知识整理和日常办公提效。
 
-    * [DreamStudio（需要翻墙）](http://beta.dreamstudio.ai/)
+| 工具                                           | 适合做什么                   | 选择理由                               |
+| ---------------------------------------------- | ---------------------------- | -------------------------------------- |
+| [Gamma](https://gamma.app/)                    | 根据主题或大纲生成演示文稿   | 适合快速搭建内容结构，再调整版式并导出 |
+| [Canva（可画）](https://www.canva.com/)        | 演示文稿、汇报材料与视觉排版 | 模板与设计编辑能力便于统一视觉风格     |
+| [ChatExcel](https://www.chatexcel.com/)        | 用自然语言处理表格数据       | 面向表格清洗、分析和结果整理           |
+| [Notion AI](https://www.notion.com/product/ai) | 团队资料、笔记和知识库协作   | 适合已经使用 Notion 的个人与团队       |
 
-    * [DALL·E](https://labs.openai.com/)
+使用建议：先用脱敏样例确认处理规则；导出后检查表格公式、数字、版式和文件兼容性。
 
-    * [Dream by WOMBO](https://dream.ai/create)
+## AI 编程与网站开发
 
-    * [Choose AI Method - starryai](https://starryai.com/app/create)
+适合代码补全、项目修改、问题排查和把想法转成网页原型。部分工具需要安装编辑器或扩展。
 
-    * [My Creations - NightCafe Creator](https://creator.nightcafe.studio/my-creations)
+| 工具                                                  | 适合做什么                     | 选择理由                           |
+| ----------------------------------------------------- | ------------------------------ | ---------------------------------- |
+| [Cursor](https://cursor.com/)                         | 在项目中理解、编写和修改代码   | 将 AI 辅助集成到代码编辑流程中     |
+| [GitHub Copilot](https://github.com/features/copilot) | 代码补全、开发问答与项目协作   | 可结合编辑器和 GitHub 开发流程使用 |
+| [v0](https://v0.app/)                                 | 通过自然语言生成网页和应用原型 | 适合快速探索页面结构与交互方案     |
 
-    * [一帧秒创 - ai 作画](https://aigc.yizhentv.com/app/tools/aiPaint)
+使用建议：给出技术栈、目标行为和现有代码；修改后审查差异，并验证关键功能。
 
-* AI 上色
+## AI 音乐与语音生成
 
-   * [Petalica paint](https://petalica.com/index_zh.html)
+适合歌曲创作、视频旁白、配音和音频内容制作。
 
-* 人物卡通化
+| 工具                                 | 适合做什么                       | 选择理由                     |
+| ------------------------------------ | -------------------------------- | ---------------------------- |
+| [Suno](https://suno.com/)            | 从主题、歌词或风格描述创作歌曲   | 适合音乐创意与歌曲草稿       |
+| [ElevenLabs](https://elevenlabs.io/) | 文本转语音、多语言配音与音频制作 | 适合旁白、有声内容和语音应用 |
 
-   * [美图 AI - 绘画机器人](https://ai.meitu.com/algorithm/generateImages/AICartoonStyle1)
+使用建议：先确定语言、语速、情绪和目标时长；发布或商用前查看对应套餐的授权条款。
 
-## AI 办公相关
+## AI 翻译与英文润色
 
-* 编程
+适合跨语言阅读、邮件表达、英文改写和文档翻译。
 
-    * 海鲸AI
+| 工具                                      | 适合做什么                   | 选择理由                     |
+| ----------------------------------------- | ---------------------------- | ---------------------------- |
+| [DeepL](https://www.deepl.com/translator) | 文本与文档翻译               | 适合日常跨语言表达和文档处理 |
+| [QuillBot](https://quillbot.com/)         | 英文改写、语法检查与表达润色 | 适合调整句式、语气和可读性   |
 
-        * [海鲸AI 官网](https://www.atalk-ai.com/)
+使用建议：提供术语表、目标读者和语气要求；专业文档重点复核术语、数字和专有名词。
 
+## 常见问题
 
-* PPT
+### 这些 AI 网站都免费吗？
 
-    * 闪击 PPT
+不一定。有些提供免费体验或基础额度，有些需要订阅，具体模型、导出、商用和使用次数也可能单独限制。本清单不统一标注“永久免费”，请以官网当前说明为准。
 
-        * [闪击 PPT 官网](https://ppt.sankki.com/editor?mode=demo)
+### 新手应该先用哪个？
 
-        * [【教程】ChatGPT 搭配闪击PPT三分钟生成 PPT，你只需要输入一个标题](https://www.bilibili.com/video/BV1oj411G7QV/)
+先选一个通用助手完成真实的小任务，例如改写一封邮件、总结一篇文章或整理周报。熟悉基本用法后，再根据任务查看对应场景的专项工具。
 
-    * MindShow
+### 这个清单如何筛选工具？
 
-        * [MindShow 官网](https://mindshow.fun/)
+优先收录有明确用途、提供官网入口、能说明适用场景的产品。根据公开功能给出选择建议，不将收录等同于完整实测或效果保证。条目按场景组织，维护者运营的产品会在介绍中注明。
 
-        * [【教程】chatgpt+mindshow，教你一分钟生成精美 PPT](https://www.bilibili.com/video/BV1Mv4y1Y7tn)
+### 链接失效、产品改名或功能变化怎么办？
 
-        * [【教程】ChatGPT只需1个标题，2分钟全自动生成 PPT](https://www.bilibili.com/video/BV1Gv4y1j7CP/)
+欢迎 [提交 Issue](https://github.com/liyanan666/ai-website-list/issues/new)，附上条目名称、原链接、变化说明和新的官方来源；也可以直接提交 PR 修正。
 
-    * motiongo
+## 推荐工具与参与维护
 
-        * [【教程】做 PPT 的福音：AI一键生成 PPT](https://www.bilibili.com/video/BV1T84y1N7CV/)
+欢迎补充值得关注的 AI 网站、修正链接和完善使用说明。提交 [Issue](https://github.com/liyanan666/ai-website-list/issues) 或 [Pull Request](https://github.com/liyanan666/ai-website-list/pulls) 时，请尽量提供：
 
-* Excel
+- 工具名称与官网地址。
+- 所属场景，以及能解决的具体问题。
+- 与现有条目相比的特点，避免只有宣传语。
+- 免费体验或付费限制，以及官方说明链接。
+- 如与产品存在开发、推广或其他利益关系，请一并注明。
 
-    * ChatExcel
+新增条目可以沿用以下格式，放入最相关的场景：
 
-        * [酷表 ChatExcel 官网](https://chatexcel.com/)
+```markdown
+| [工具名称](https://example.com/) | 具体适用任务 | 功能特点与选择理由 |
+```
 
-        * [ChatGPT神器-聊天操控Excel电子表格，所有工作瞬间完成，小白福利！](https://www.bilibili.com/video/BV17g4y1b7ho/)
- 
-        * [【教程】为什么 ChatExcel 也火了？](https://www.chinaz.com/2023/0309/1504186.shtml)
- 
-    * 搭配 VBA
- 
-        * [【教程】用 ChatGPT 自动化操作 Excel，十倍提升你的工作效率！](https://www.bilibili.com/video/BV1J8411p7wX/)
- 
-        * [ChatGPT傻瓜式教程：Excel 白痴如何使用 ChatGPT 操作表格](https://www.bilibili.com/video/BV1FD4y1P7Jg/)
- 
-* Word
+维护时优先检查官网链接、品牌名称、功能定位和场景归属；涉及功能或链接调整时，同步更新文首的整理日期。不明确的额度、价格和模型版本不写死，减少信息过期。
 
-    * [【教程】全球首个集成 ChatGPT 的 Office 软件来了](https://www.bilibili.com/video/BV1Xb41197cu/)
+如果这个项目帮你找到了合适的 AI 工具，欢迎 Star 收藏，也欢迎分享给有需要的人。
 
-## AI 其他场景
-
-* [一帧秒创 - ai 帮写](https://aigc.yizhentv.com/app/tools/aiHelp)
-
-* [达芬奇——你的AI创作大师](https://ai.teefactech.com/home)
-
-* [AI帮个忙 | 多功能AI小帮手](https://ai-toolbox.codefuture.top/)
-
+[回到顶部](#ai-工具导航chatgptclaudedeepseek-等主流-ai-与场景推荐)
