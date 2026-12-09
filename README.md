@@ -26,17 +26,17 @@
 
 刚接触 AI，可以先从下面的通用助手中选一个，尝试问答、写作和资料整理，再根据任务选择专门工具。
 
-| AI 产品                                            | 开发方                             | 可以从这些任务开始                     |
-| -------------------------------------------------- | ---------------------------------- | -------------------------------------- |
-| [ChatGPT（GPT）](https://chatgpt.com/)             | OpenAI                             | 日常问答、写作、代码辅助、图片创作     |
-| [Claude](https://claude.ai/)                       | Anthropic                          | 长文整理、内容起草、代码分析与协作     |
-| [Gemini](https://gemini.google.com/)               | Google                             | 通用问答、多模态任务与 Google 生态协作 |
-| [DeepSeek（深度求索）](https://chat.deepseek.com/) | 深度求索                           | 中文问答、推理、数学与代码问题         |
-| [豆包](https://www.doubao.com/)                    | 字节跳动                           | 中文对话、日常写作与创意表达           |
-| [Kimi](https://www.kimi.com/)                      | 月之暗面                           | 资料搜索、文件阅读与内容整理           |
-| [千问（通义千问）](https://www.qianwen.com/)       | 阿里巴巴                           | 中文问答、学习辅助与办公任务           |
-| [Perplexity](https://www.perplexity.ai/)           | Perplexity                         | 联网搜索、带来源的回答与资料调研       |
-| [海鲸 AI](https://www.haijingai.com)               | 公文、周报、营销文案与社交媒体内容 | 提供场景写作模板，方便起草和修改内容   |
+| AI 产品                                            | 开发方     | 可以从这些任务开始                           |
+| -------------------------------------------------- | ---------- | -------------------------------------------- |
+| [ChatGPT（GPT）](https://chatgpt.com/)             | OpenAI     | 日常问答、写作、代码辅助、图片创作           |
+| [Claude](https://claude.ai/)                       | Anthropic  | 长文整理、内容起草、代码分析与协作           |
+| [Gemini](https://gemini.google.com/)               | Google     | 通用问答、多模态任务与 Google 生态协作       |
+| [DeepSeek（深度求索）](https://chat.deepseek.com/) | 深度求索   | 中文问答、推理、数学与代码问题               |
+| [豆包](https://www.doubao.com/)                    | 字节跳动   | 中文对话、日常写作与创意表达                 |
+| [Kimi](https://www.kimi.com/)                      | 月之暗面   | 资料搜索、文件阅读与内容整理                 |
+| [千问（通义千问）](https://www.qianwen.com/)       | 阿里巴巴   | 中文问答、学习辅助与办公任务                 |
+| [Perplexity](https://www.perplexity.ai/)           | Perplexity | 联网搜索、带来源的回答与资料调研             |
+| [海鲸 AI](https://www.haijingai.com)               | 海鲸 AI    | 日常问答、写作、联网搜索、文件阅读与内容整理 |
 
 **怎么选？** 日常使用先比较回答是否符合需求；处理资料时看文件支持和来源引用；写代码时看能否结合项目上下文。用同一个真实任务试用，比只比较模型名称更有参考价值。
 
